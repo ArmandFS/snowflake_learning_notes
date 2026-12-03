@@ -3,3 +3,21 @@
 #### Snowflake offers these benefits because it is a cloud-based to a company:
 - No software installations to be carried out by Tsai and her coworkers (or you and yours)
 - No hardware purchases and/or software upgrades or maintenance windows for Tsai and her coworkers (or you and yours)
+
+#### Why a trial account?
+- For Snowflake trial account, when using a job account, you can't use all of snowflake's features.
+- Using a trial account, you can access all of snowflake's features and also if you mess up, you don't need to worry about anything.
+- Snowflake changes all the time, especially the UI. Essentials workshops are designed for people to be self-directed, so try out and explore to get the task done!
+- ask questions in the forums or sign-up for an instructor lead course to get answers from instructors.
+
+### UI has changed!
+- Snowsight is snowflake's UI
+- The UI (particularly, the Navigation sidebar) changes regularly due to product updates and improvements, occasionally without much forewarning.
+- This trial account is where you'll be doing ALL YOUR LAB WORK for this workshop.
+- for creating a new database, go to workspaces -> create new workspaces, make an untitled.sql file, then run this sql command:
+  
+`
+CREATE DATABASE DEMO_DB
+`
+
+- explore the database schema and information, 64 information schemas, lots of schemas, and some of it is varchar, timestamp, roles, boolean variables, arrays, objects, etc
