@@ -14,10 +14,17 @@
 - Snowsight is snowflake's UI
 - The UI (particularly, the Navigation sidebar) changes regularly due to product updates and improvements, occasionally without much forewarning.
 - This trial account is where you'll be doing ALL YOUR LAB WORK for this workshop.
+
+### Creating and Exploring a Database
 - for creating a new database, go to workspaces -> create new workspaces, make an untitled.sql file, then run this sql command:
   
 `
 CREATE DATABASE DEMO_DB
 `
 
-- explore the database schema and information, 64 information schemas, lots of schemas, and some of it is varchar, timestamp, roles, boolean variables, arrays, objects, etc
+- explore the database schema and information (2 schemas), 64 tables and some of it is varchar, timestamp, roles, boolean variables, arrays, objects, etc
+- owner is `ACCOUNTADMIN`
+
+### Transferring Ownership of Database to SYSADMIN role
+- go to the 3 bullets at the top then transfer ownership to `SYSADMIN`
+- this means that `ACCOUNTADMIN` and `SYSADMIN` has ownership to the DEMO_DB database
