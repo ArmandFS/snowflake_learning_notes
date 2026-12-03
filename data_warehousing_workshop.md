@@ -28,3 +28,9 @@ CREATE DATABASE DEMO_DB
 ### Transferring Ownership of Database to SYSADMIN role
 - go to the 3 bullets at the top then transfer ownership to `SYSADMIN`
 - this means that `ACCOUNTADMIN` and `SYSADMIN` has ownership to the DEMO_DB database
+- `ACCOUNTADMIN` owns the `SYSADMIN` role, so it has ownership rights, but indirectly and also `ACCOUNTADMIN` owned the database originally because it was the role setting during database creation
+- We can also switch our system role back to SYSADMIN
+  
+### Identity vs Access
+
+
