@@ -33,4 +33,15 @@ CREATE DATABASE DEMO_DB
   
 ### Identity vs Access
 
+Identity: is about who you are. If you can prove your identity, that's called being authenticated
+
+Access: is about What you are allowed to see/Do. If you have the right to access something, that's called being authorized. 
+
+They are separate processes, think of it like:
+
+- a human named Tsai has to prove who she is and why she needs access, the authenticator can then let them in if she knows the password and other secret credentials. Now she is TYANG (user) inside of snowflake
+- if TYANG wants to use a certain aspect or access data in snowflake, the Authorizer will have to give her privileged access. This is due to RBAC (Role based access control)
+- roles are assigned to users, so the authorizer can allow or deny her task based on her current role. 
+
+
 
