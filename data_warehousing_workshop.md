@@ -52,3 +52,18 @@ They are separate processes, think of it like:
 - SYSADMIN is the hat for creating. SYSADMIN role is used to create tables, databases, warehouses, etc.
 - There's 1 other role, ORGADMIN. Org admin role can create new snowflake accounts, and can configure very high level settings
 
+### DAC (Discretionary Access Control)
+- It's like google docs view created
+- You own nit, you can choose who to share it with
+- Except the owner isn't the user, it's the role
+- The role controls which other roles can see things
+- The SYSADMIN role can decide whether or not a certain role can do things with a certain table?
+
+### Default Role Assignment
+- DEFAULT ROLE is a user setting designed for convenience.
+- Each USER has a role assigned as their default, the default role that has been assigned to the trial account is ACCOUNTADMIN role.
+- Every time you log into Snowflake, the role is set to ACCOUNTADMIN
+  
+
+
+
