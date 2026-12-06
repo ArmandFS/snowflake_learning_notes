@@ -43,5 +43,12 @@ They are separate processes, think of it like:
 - if TYANG wants to use a certain aspect or access data in snowflake, the Authorizer will have to give her privileged access. This is due to RBAC (Role based access control)
 - roles are assigned to users, so the authorizer can allow or deny her task based on her current role. 
 
-
+### Changing your Role setting
+- All users get assigned to a Public role
+- as a trial account, you have the ACCOUNTADMIN and by default have SECURITYADMIN, SYSADMIN, and USERADMIN through RBAC inheritence.
+- different people in a company will have different roles, etc.
+- think of roles as hats, where ACCOUNTADMIN can see and do anything
+- SECURITYADMIN and USERADMIN admin are for gatekeeping the database
+- SYSADMIN is the hat for creating. SYSADMIN role is used to create tables, databases, warehouses, etc.
+- There's 1 other role, ORGADMIN. Org admin role can create new snowflake accounts, and can configure very high level settings
 
