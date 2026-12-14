@@ -63,6 +63,21 @@ They are separate processes, think of it like:
 - DEFAULT ROLE is a user setting designed for convenience.
 - Each USER has a role assigned as their default, the default role that has been assigned to the trial account is ACCOUNTADMIN role.
 - Every time you log into Snowflake, the role is set to ACCOUNTADMIN
+
+### Warehouses in Trial Account
+
+- In Snowflake, data is held in databases and any processing of data is done by something called a "warehouse."
+- The terminology is a is that think of a warehouse as a special kind of database, not as a compute engine. Only snowflake calls computing engines "warehouses"
+- when your trial account was created, three compute resources (a.k.a "warehouses") were created for you.
+- COMPUTE_WH is owned by ACCOUNTADMIN (will be used in this for lab work)
+- SNOWFLAKE_LEARNING_WH is owned by ACCOUNTADMIN. This is a default warehouse granted to new accounts (not used)
+- a third warehouse is called SYSTEM$STREAMLIT_NOTEBOOK_WH. This one is used by Snowflake to do any work required by streamlit apps and notebooks you create and run.
+- You can transfer the COMPUTE_WH warehouse to SYSADMIN by 3 buttons at the top -> transfer ownership -> select line -> select role -> SYSADMIN -> then Transfer.
+
+  
+
+
+
   
 
 
