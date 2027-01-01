@@ -81,7 +81,15 @@ They are separate processes, think of it like:
 
 ### Setting up Database and Schemas
 - Set role to SYSADMIN, create new database named GARDEN_PLANTS, drop public schema and then create FRUITS, FLOWERS, AND VEGGIES schema
--  
+- Every .sql file has 4 dropdown menus near the top. Two are in the upper right corner and two are close to the first line of code.
+- When you click the RUN button, the code that will run is based on 2 things, the position of the cursor when you click RUN, and the semi-colons in the worksheet
+- A RUN will cover everything in a single statement. A Single statement is from one semi-colon to the next.
+- The most recent statement you have RUN will have a blue bar next to it
+
+### Running SHOW commands
+- object pickers help you locate and pick objects. "Objects" is a generic terms for databases, schemas, tables, views, etc
+- SHOW DATABASES and SHOW SCHEMAS just show the details of schemas and databases
+- 
 
   
 
