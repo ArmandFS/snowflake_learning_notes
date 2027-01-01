@@ -73,7 +73,15 @@ They are separate processes, think of it like:
 - SNOWFLAKE_LEARNING_WH is owned by ACCOUNTADMIN. This is a default warehouse granted to new accounts (not used)
 - a third warehouse is called SYSTEM$STREAMLIT_NOTEBOOK_WH. This one is used by Snowflake to do any work required by streamlit apps and notebooks you create and run.
 - You can transfer the COMPUTE_WH warehouse to SYSADMIN by 3 buttons at the top -> transfer ownership -> select line -> select role -> SYSADMIN -> then Transfer.
-- lets speedrun ts fr fr
+
+### Data Containers
+- Folders, Files and Sheets form a hierarchy of data containers
+- Database systems have similiar hierarchies
+- Collection of tables are schemas, collection of schemas are databases
+
+### Setting up Database and Schemas
+- Set role to SYSADMIN, create new database named GARDEN_PLANTS, drop public schema and then create FRUITS, FLOWERS, AND VEGGIES schema
+-  
 
   
 
