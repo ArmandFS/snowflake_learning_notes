@@ -73,6 +73,7 @@ They are separate processes, think of it like:
 - SNOWFLAKE_LEARNING_WH is owned by ACCOUNTADMIN. This is a default warehouse granted to new accounts (not used)
 - a third warehouse is called SYSTEM$STREAMLIT_NOTEBOOK_WH. This one is used by Snowflake to do any work required by streamlit apps and notebooks you create and run.
 - You can transfer the COMPUTE_WH warehouse to SYSADMIN by 3 buttons at the top -> transfer ownership -> select line -> select role -> SYSADMIN -> then Transfer.
+- lets speedrun ts fr fr
 
   
 
