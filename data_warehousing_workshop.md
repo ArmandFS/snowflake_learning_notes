@@ -89,7 +89,23 @@ They are separate processes, think of it like:
 ### Running SHOW commands
 - object pickers help you locate and pick objects. "Objects" is a generic terms for databases, schemas, tables, views, etc
 - SHOW DATABASES and SHOW SCHEMAS just show the details of schemas and databases
-- 
+- When we change the DB context (let's say it's to SNOWFLAKE database), and run show schemas, it shows the schemas in the account.
+
+### Tables, Data Types, and Loading Data
+- Uses data modelling and normalization. Add an ID table, with a root depth code for each root depth name.
+- Classify each column on the type of data (like number, text, data types) and also decide on the maximum length
+- To create a root_depth table, we need to create a sql file, which has this code below:
+
+```
+create or replace table ROOT_DEPTH (
+    ROOT_DEPTH_ID number(1),
+    ROOT_DEPTH_CODE text(1),
+    ROOT_DEPTH_NAME text(7),
+    UNIT_OF_MEASURE text(2),
+    RANGE_MIN number(2),
+    RANGE_MAX number(2)
+);
+```
 
   
 
