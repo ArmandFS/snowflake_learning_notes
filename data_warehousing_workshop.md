@@ -152,7 +152,17 @@ LIMIT 1;
 - If multi-cluster/elastic warehousing is available (Enterprise edition or above) a warehouse is capable of scaling out in times of increased demand.  (Adding temporary teams, made up of a collection of temporary workers).
 - If multi-cluster scaling out takes place, clusters are added for the period of demand and then clusters are removed (snap back) when demand decreases. (Removing temporary teams).
 - The number of servers in the original cluster dictates the number of servers in each cluster during periods where the warehouse scales out by adding clusters.
+- You shouldn't always compute or upsize everything. Snowflake recommends always starting with extra-mall warehouses and only scale up if you find a good reason.
+- XS warehouses cost less than five dollars to run for an hour. The biggest warehouse, the 6XL, costs ove 500 times that amount.
+- Free trial has 400 credits, and you can run an XS for 400 hours, or run 6XL for less than one hour.
+- For on the job snowflake usage, you will likely have people who oversee the configuration of your warehouses.
+- Snowflake recommends that each account have people who oversee costs and will have advanced knowledge of how to best choose warehouse sizes and configure the elasticity settings.
 
+### Snowflake Monitoring
+- Snowflake has many ways for you to monitor and control costs.
+- A resource monitor can help you monitor (now changed to cost management)
+- When you get close to the daily limit, you will get a notification. If you want to work for a few more hours bump the limit up to 5 for the day. It's all within your power.
+- 
   
 
 
