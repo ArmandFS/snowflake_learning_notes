@@ -107,6 +107,21 @@ create or replace table ROOT_DEPTH (
 );
 ```
 - Then you have to make sure the role, database, warehouse, and schemas are correct (focus on VEGGIES)
+- Create ROOT DEPTH table, and if you named it wrong, you can use `alter table` and `rename` function.
+- You can also view the definition of the table. Snowflake made changes to the SQL, like converting text data to VARCHAR, and also added a comma and digit t orepresent the number of decimals in each NUMBER column.
+- We can use preview table to see the data. Right now it is empty, but we can insert One Row into ROOT_DEPTH table using insert statement below:
+```
+insert into root_depth 
+values
+(
+    1,
+    'S',
+    'Shallow',
+    'cm',
+    30,
+    45
+);
+```
   
 
 
