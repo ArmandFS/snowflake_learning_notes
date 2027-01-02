@@ -132,7 +132,26 @@ LIMIT 1;
 ```
 
 ### Worksheets & Warehouses
-
+- Every worksheet has 4 context settings
+- first 2 settings provide a shortcut to the database and warehouse.
+- The other 2 context settings are for the user role and the warehouse. Warehouse is the computing power in snowflake.
+- The warehouse in snowflake is called COMPUTE_WH. If 10 mins go by without running any code, it will turn off and saves cost. If code is ran, then it will turn on again
+- ROLE and WAREHOUSE Drop menu values are REQUIRED
+- DATABASE and SCHEMA drop menu values are suggested starting points but not required.
+- Data in warehouses are metaphorical, where we place goods inside warehouses. The servers are the workers and data are the goods. Snowflake calls them storage and compute. Some warehouses are small, big, and more bigger warehouses has more computer power and servers.
+- In the field of data warehousing, companies create Data Mart (like HR, Customer service, engineering).
+- In Snowflake, data never sections off data because its architecture is designed for massive data retrieval and no need for replication.
+- Every warehouse has access to all data at all times
+- There are S, M, L and XL sizes of warehouses.
+- We have different clusters for different sizes of warehouses (more clusters = bigger warehouses)
+- Scaling up or down warehouses is changing the size of the warehouse.
+- Elastic warehouses are called multi-cluster warehouses
+- All snowflake editions offer scale up, scale down, auto-suspend, and auto-resume
+- Changing the size of warehouse changes the number of servers in the cluster. (Scaling Up)
+- Changing the size of an existing warehouse is called scaling up or scaling down
+- If multi-cluster/elastic warehousing is available (Enterprise edition or above) a warehouse is capable of scaling out in times of increased demand.  (Adding temporary teams, made up of a collection of temporary workers).
+- If multi-cluster scaling out takes place, clusters are added for the period of demand and then clusters are removed (snap back) when demand decreases. (Removing temporary teams).
+- The number of servers in the original cluster dictates the number of servers in each cluster during periods where the warehouse scales out by adding clusters.
 
   
 
