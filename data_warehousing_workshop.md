@@ -122,8 +122,16 @@ values
     45
 );
 ```
-  
+- Sometimes, the Does not Exist or NOT authorized error will come up. It will happen due to role issues, ownership, etc, and can easily be fixed by changing the role, changing the context menus, or full qualify the object name by adding its full location.
+- A Select star statement starts with SELECT * which means to ask for all columns in the table.
+- If we want all columns, but not rows, we can just run a select * with a limit, like this.
+```
+SELECT *
+FROM ROOT_DEPTH 
+LIMIT 1;
+```
 
+### Worksheets & Warehouses
 
 
   
