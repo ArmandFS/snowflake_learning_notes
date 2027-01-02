@@ -106,7 +106,7 @@ create or replace table ROOT_DEPTH (
     RANGE_MAX number(2)
 );
 ```
-
+- Then you have to make sure the role, database, warehouse, and schemas are correct (focus on VEGGIES)
   
 
 
